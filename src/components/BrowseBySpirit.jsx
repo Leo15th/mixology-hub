@@ -1,12 +1,5 @@
+import { spirits } from "../data/general-data"
 export default function BrowseBySpirit(){
-    const spirits = [
-        {name: "Whiskey"},
-        {name: "Vodka"},
-        {name: "Gin"},
-        {name: "Tequila"},
-        {name: "Rum"},
-        {name: "Brandy"}
-    ]
     return(
         <section className="bg-amber-50">
             <div>
