@@ -1,7 +1,8 @@
-import { Link } from "react-router-dom"
+import { Link, useLocation } from "react-router-dom"
 import { useParams } from "react-router-dom"
 import { useEffect,useState } from "react"
 export default function DetailsPage(){
+    const location = useLocation();
     const [drinkData, setDrinkData] = useState(null);
     const {id} = useParams()
     useEffect(()=>{
@@ -13,8 +14,6 @@ export default function DetailsPage(){
         fetchById()
     },[id])
 
-    
-    
     const ingredients = drinkData ? Object.keys(drinkData)
     .filter((ing)=> ing.startsWith("strIngredient") && drinkData[ing]?.trim())
     .map((ing)=>{
@@ -30,7 +29,7 @@ export default function DetailsPage(){
     
     return(
         <>
-            <Link to="/recipes">Back to Recipes Page</Link>
+            <Link to={`/recipes${location.state?.previousSearch || ""}`}>Back to Recipes Page</Link>
             {
                 drinkData &&
                 <div className="w-1/3 bg-amber-200">
