@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 export default function ImgCard({cocktail}){
     return(
         <div id={cocktail.id} className="border">
@@ -5,7 +6,7 @@ export default function ImgCard({cocktail}){
             <div className="p-2">
                 <h3>{cocktail.name}</h3>
                 <p>{cocktail.spirit}</p>
-                <button className="border rounded-lg px-2 py-1">View Recipe</button>
+                <Link to={`/drink/${cocktail.id}`} className="border rounded-lg px-2 py-1">View Recipe</Link>
             </div>
         </div>
     )

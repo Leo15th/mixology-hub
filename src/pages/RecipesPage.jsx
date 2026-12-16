@@ -1,6 +1,6 @@
 import { useState } from "react"
 import RecipesMiniHero from "../components/RecipesMiniHero"
-import RecipesFilteredBtns from "../components/RecipesFilteredBtns"
+// import RecipesFilteredBtns from "../components/RecipesFilteredBtns"
 import RecipesImgCardsContainer from "../components/RecipesImgCardsContainer"
 export default function RecipesPage(){
     const [cocktailData, setCocktailData] = useState([])
@@ -26,7 +26,7 @@ export default function RecipesPage(){
     return(
         <>
             <RecipesMiniHero onSearch={handleSearch}/>
-            <RecipesFilteredBtns/>
+            {/* <RecipesFilteredBtns/> */}
             {
                 loading ?
                 <div className="min-h-[30vh]">
