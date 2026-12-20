@@ -28,6 +28,7 @@ export default function RecipesPage(){
             }finally{
                 setLoading(false)
                 setHasSearch(true)
+                console.log(cocktailData)
             }
         }
         cocktailFetch();
@@ -39,8 +40,8 @@ export default function RecipesPage(){
             {/* <RecipesFilteredBtns/> */}
             {
                 loading ?
-                <div className="min-h-[30vh]">
-                    <h2>Loading...</h2>
+                <div className="min-h-[50vh] flex justify-center items-center bg-amber-50">
+                    <h2 className="header text-4xl font-black">Loading...</h2>
                 </div>
                 :
                 <RecipesImgCardsContainer cocktailData={cocktailData} hasSearch={hasSearch}/>

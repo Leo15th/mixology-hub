@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+@theme {
+    --color-primary: #0B3954;
+    --color-secondary: #E1D89F;
+    --color-light: #E3E3E3;
+    --color-medium: #686963;
+    --color-dark: #0D0628;
+    --font-text-primary: "Playfair Display", serif;
+    --font-text-secondary: "Plus Jakarta Sans", sans-serif
+}
+.header{
+    @apply font-text-primary
+}
+.description{
+    @apply font-text-secondary
+}
+.section-header{
+    @apply font-text-primary font-bold italic text-2xl tracking-wide text-center md:text-3xl
+}
+.section-description{
+    @apply font-text-secondary text-base text-center md:text-lg
+}
+.primary-btn{
+    @apply bg-primary text-lg font-text-primary text-secondary font-bold rounded-xl px-4 py-2 transition-all duration-300 hover:bg-secondary hover:border hover:border-primary hover:text-primary hover:shadow-md hover:scale-105 hover:cursor-pointer active:scale-95 md:text-xl
+}
+.img-header{
+    @apply font-text-primary font-bold italic text-2xl tracking-wide text-center
+}
+.img-description{
+    @apply font-text-secondary tracking-wide text-base text-center
+}

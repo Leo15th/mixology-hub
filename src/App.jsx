@@ -7,9 +7,9 @@ import DetailsPage from "./pages/DetailsPage"
 import Footer from "./components/Footer"
 export default function App(){
   return(
-    <>
+    <div className="flex flex-col min-h-screen">
       <Nav/>
-      <main className="pt-16">
+      <main className="pt-16 flex flex-1 flex-col">
         <Routes>
           <Route index element={<HomePage/>}/>
           <Route path="/recipes" element={<RecipesPage/>}/>
@@ -18,6 +18,6 @@ export default function App(){
       </main>
       {/* <Test/> */}
       <Footer/>
-    </>
+    </div>
   )
 }
